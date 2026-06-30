@@ -1,16 +1,36 @@
-# React + Vite
+# React Todo Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bu proje, React bileşen mimarisini, durum yönetimini (state), bileşenler arası veri aktarımını (props) ve yerel depolama (`localStorage`) entegrasyonunu öğrenmek ve pekiştirmek amacıyla geliştirilmiş modern bir Todo uygulamasıdır.
 
-Currently, two official plugins are available:
+##  Canlı Demo
+Uygulamayı canlıda test etmek için: https://react-todo-app-seven-mauve.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+##  Özellikler
+* **Todo Ekleme:** Yeni görevler ekleyebilir, klavyeden `Enter` tuşu ile hızlıca kaydedebilirsiniz.
+* **Todo Silme:** Listelenen görevleri tek tıkla tamamen kaldırabilirsiniz.
+* **Todo Güncelleme:** Mevcut görevlerin içeriğini satır içinde düzenleyip `Enter` veya onay butonu ile kaydedebilirsiniz.
+* **Kalıcı Hafıza (LocalStorage):** Tarayıcı yenilense veya kapatılsa dahi verileriniz kaybolmaz, kaldığı yerden yüklenir.
+* **Responsive & Modern Arayüz:** Koyu tema standartlarına uygun, metin taşmalarını ve düzen kaymalarını engelleyen CSS mimarisi.
 
-## React Compiler
+##  Kullanılan Teknolojiler
+* **React (Vite)**
+* **JavaScript (ES6+)**
+* **React Icons** (Arayüz ikonları için)
+* **CSS3** (Özel modern karanlık tema)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+##  Kurulum ve Çalıştırma
 
-## Expanding the ESLint configuration
+Projeyi yerel bilgisayarınızda çalıştırmak için terminalden aşağıdaki komutları sırayla çalıştırın:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+# 1. Projeyi bilgisayarınıza klonlayın
+git clone https://github.com/oguzhankinali/react-todo-app.git
+
+# 2. Proje klasörünün içine girin
+cd react-todo-app
+
+# 3. Gerekli tüm bağımlılıkları yükleyin
+npm install
+
+# 4. Projeyi lokal sunucuda (development modunda) başlatın
+npm run dev
